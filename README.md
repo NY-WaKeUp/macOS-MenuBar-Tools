@@ -6,7 +6,8 @@ Small native tools for the Mac menu bar. Each app lives in its own repository an
 
 | [ExitBar](https://github.com/NY-WaKeUp/ExitBar) | [SoundStrip](https://github.com/NY-WaKeUp/SoundStrip) |
 | :--- | :--- |
-| 在菜单栏查看 ChatGPT 看到的出口 IP，检测地址变化，统计 iPhone USB 流量。 | 跟随系统声音实时跳动的音乐频谱，可自选单色，静音 4 秒后自动收窄。 |
+| See the IP ChatGPT sees. Check every 30 seconds, 1 minute, 2 minutes or 5 minutes. | Visualize system audio in a color you choose. The spectrum shrinks after 4 seconds of silence. |
+| 查看 ChatGPT 看到的出口 IP，默认每分钟检测一次，间隔可调。支持基准 IP 对比和 iPhone USB 流量统计。 | 跟随系统声音实时跳动的音乐频谱，可自选单色，静音 4 秒后自动收窄。 |
 | [![ExitBar 预览](https://raw.githubusercontent.com/NY-WaKeUp/ExitBar/main/preview.png)](https://github.com/NY-WaKeUp/ExitBar) | [![SoundStrip 预览](https://raw.githubusercontent.com/NY-WaKeUp/SoundStrip/main/preview.png)](https://github.com/NY-WaKeUp/SoundStrip) |
 | macOS 14+ · [构建与配置](https://github.com/NY-WaKeUp/ExitBar#readme) | macOS 14.2+ · [构建与授权](https://github.com/NY-WaKeUp/SoundStrip#readme) |
 
